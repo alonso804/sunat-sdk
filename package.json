@@ -69,7 +69,7 @@
     "decimal.js": "10.6.0",
     "fast-xml-parser": "5.12.0",
     "fflate": "0.8.3",
-    "node-forge": "1.4.3",
+    "node-forge": "1.4.4",
     "xml-crypto": "6.4.0",
     "zod": "4.6.7"
   },
